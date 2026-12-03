@@ -2,6 +2,12 @@
 
 # NEON RUNNER
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="neon-runner — A retro auto-fire side-scrolling shooter in one self-contained HTML file — move, jump and duck; the gun fires itself." width="100%">
+</p>
+<!-- visual:end -->
+
 <!-- shot:start -->
 
 ![Screenshot](docs/shot.png)
